@@ -1,6 +1,6 @@
 # hestia-antideadzone (`adz`)
 
-A lightweight, system-wide Linux daemon and CLI (`adz`) that removes forced in-game analog stick and trigger deadzones and shapes response curves at the kernel input level—without relying on Steam Input.
+A lightweight, system-wide Linux daemon and CLI (`adz`) that removes forced in-game analog stick and trigger deadzones and shapes response curves at the kernel input level - without relying on Steam Input.
 
 When active, the daemon reads your physical controller via `evdev`, applies per-stick and per-trigger deadzone, anti-deadzone, and response curve shaping, and re-emits a persistent virtual Xbox 360-style gamepad (`Xbox Wireless Controller`, `045e:028e`) through `uinput`. Buttons, D-pad inputs (normalized to `ABS_HAT0X`/`ABS_HAT0Y`), and force-feedback (`EV_FF`) rumble effects pass through seamlessly.
 
